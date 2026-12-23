@@ -153,8 +153,8 @@ a { color: var(--accent-blue); }
 
 .hero-portrait {
   display: block;
-  width: clamp(180px, 26vw, 280px);
-  aspect-ratio: 1 / 1;
+  width: clamp(220px, 34vw, 360px);
+  aspect-ratio: 1.45 / 1;
   object-fit: cover;
   border-radius: 50%;
   margin: 2rem auto;
